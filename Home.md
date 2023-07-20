@@ -1,3 +1,8 @@
+
+![image](https://github.com/ArianAghamohseni/Linear_Programming/assets/97909214/4bc20ab2-dec1-4407-8d0b-8664e358779f)
+
+
+
 Description:
 
 - We need to fulfill the demand in each period, assuming that it is necessary.
